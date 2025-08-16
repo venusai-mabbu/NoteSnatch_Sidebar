@@ -1,0 +1,20 @@
+{
+  "name": "NoteSnatch SidePanel",
+  "description": "Capture selected text + tasks and manage them in a draggable side panel.",
+  "version": "1.0",
+  "manifest_version": 3,
+
+  "permissions": ["activeTab", "scripting", "sidePanel", "storage","tabs"],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_title": "Open Side Panel"
+  },
+
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}
